@@ -1,1 +1,1 @@
-Welcome to the camunda-delegator-lib wiki!
+* [Extending camunda delegator](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/wiki/Extending-camunda-delegator)
