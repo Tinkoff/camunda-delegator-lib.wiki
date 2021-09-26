@@ -52,6 +52,8 @@ class CustomInterceptor : DelegateInterceptor() {
 }
 ```
 
+_The order of the interceptors is important_
+
 ***
 
 # Custom delegate invocation
