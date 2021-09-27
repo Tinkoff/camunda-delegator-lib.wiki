@@ -22,10 +22,6 @@ class CustomResolver : DelegateArgumentResolver {
 ```
 _We recommend creating a marker annotation for each argument type_.
 
-
-***
-
-
 # Custom delegate interceptor
 
 Create a class that implements the interface
@@ -53,8 +49,6 @@ class CustomInterceptor : DelegateInterceptor() {
 ```
 
 _The order of the interceptors is important_
-
-***
 
 # Custom delegate invocation
 
