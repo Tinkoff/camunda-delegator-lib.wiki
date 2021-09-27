@@ -53,6 +53,6 @@ class SimpleDelegate {
 }
 ```
 
-> In kotlin method argumets with `?` is optional. In Java optional parameter should be marked with any `@Nullable` annotation
+> In Kotlin method argumets with `?` is optional. In Java optional parameter should be marked with any `@Nullable` annotation
 
 You can write custom [resolvers](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/wiki/Extending-camunda-delegator#custom-arguments-resolvers)
