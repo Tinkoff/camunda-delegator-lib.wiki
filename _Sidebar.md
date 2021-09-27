@@ -1,2 +1,0 @@
-* [How delegator works](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/wiki/How-delegator-works)
-* [Extending camunda delegator](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/wiki/Extending-camunda-delegator)
