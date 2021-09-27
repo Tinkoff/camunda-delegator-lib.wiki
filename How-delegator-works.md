@@ -1,3 +1,11 @@
+# Setup
+
+Before creating the engine, the `BpmnParseFactory` and `ExpressionManager` are configured in the [plugin](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/blob/main/camunda-delegator/src/main/kotlin/ru/tinkoff/top/camunda/delegator/config/BpmnParserCamundaPlugin.kt).
+
+Аfter the application is fully launched, all delegates are registered in the [registry](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/blob/main/camunda-delegator/src/main/kotlin/ru/tinkoff/top/camunda/delegator/delegates/register/DelegateMethodHandlerRegister.kt).
+
+# Execution
+
 Delegate executing based on chain of interceptors. Interceptors used for resolving delegate arguments, process return value and exception processing.
 
 Default interceptors:
@@ -6,5 +14,3 @@ Default interceptors:
 
 You can [write](https://github.com/TinkoffCreditSystems/camunda-delegator-lib/wiki/Extending-camunda-delegator#custom-delegate-interceptor)
 custom delegate interceptors with your logic.
-
-## Delegate inputs
