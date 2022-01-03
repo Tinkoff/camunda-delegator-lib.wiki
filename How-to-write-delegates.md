@@ -47,7 +47,7 @@ class SimpleDelegate {
     fun doNothing(
       @Variable("local") localVariable: String,
       @Variable("optional") optionalVariable: String?,
-      @Variable("global", isLocal = true) globalVariable: String,
+      @Variable("global", isLocal = false) globalVariable: String,
       @DelegateExecutionAnn execution: DelegateExecution
     ) {}
 }
